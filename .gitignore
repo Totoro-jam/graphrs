@@ -17,6 +17,7 @@ packages/core/wasm/*.d.ts
 .idea/
 *.swp
 *.swo
+.codefuse
 
 # OS
 .DS_Store

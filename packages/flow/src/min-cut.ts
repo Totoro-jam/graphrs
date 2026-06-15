@@ -17,7 +17,7 @@ export async function minCut(graph: Graph, source: number, target: number): Prom
     };
     const partitionSet = new Set(raw.partition);
     const allNodes = graph.nodes();
-    const otherPartition = allNodes.filter((n) => !partitionSet.has(n));
+    const otherPartition = allNodes.filter((n: number) => !partitionSet.has(n));
 
     const edgePairs = graph._getEdgePairs();
     const cutEdges: [number, number][] = [];

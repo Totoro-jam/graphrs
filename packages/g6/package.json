@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "type": "module",
   "license": "MIT",
-  "description": "AntV G6 5.x adapter for @graphrs — layout, community detection, and centrality on G6 graphs",
+  "description": "AntV G6 5.x adapter for @graphrs \u2014 layout, community detection, and centrality on G6 graphs",
   "keywords": [
     "graph",
     "g6",
@@ -85,6 +85,10 @@
     "node": ">=20.0.0"
   },
   "devDependencies": {
+    "@graphrs/centrality": "workspace:^",
+    "@graphrs/community": "workspace:^",
+    "@graphrs/core": "workspace:^",
+    "@graphrs/layout": "workspace:^",
     "@vitest/coverage-v8": "^2.1.9"
   }
 }
