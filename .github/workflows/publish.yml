@@ -73,7 +73,7 @@ jobs:
           cp wasm-pkg/igraph_wasm.d.ts packages/core/wasm/ 2>/dev/null || true
           cp wasm-pkg/igraph_wasm_bg.wasm.d.ts packages/core/wasm/ 2>/dev/null || true
 
-      - uses: pnpm/action-setup@v6
+      - uses: pnpm/action-setup@v6.0.9
       - uses: actions/setup-node@v6
         with:
           node-version: 24
